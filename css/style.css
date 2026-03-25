@@ -107,7 +107,7 @@ nav {
 
 h1 {
     font-family: var(--sans);
-    font-size: clamp(3.2rem, 9vw, 8rem);
+    font-size: clamp(2.4rem, 10vw, 8rem);
     font-weight: 800;
     line-height: 0.94;
     letter-spacing: -0.035em;
@@ -508,8 +508,9 @@ footer {
 
 /* ── RESPONSIVE ── */
 @media (max-width: 768px) {
-    #hero { padding: 7rem 5vw 3.5rem; }
-    section { padding: 3.5rem 5vw; }
+    #hero { padding: 7rem 3vw 3.5rem; }
+    section { padding: 3.5rem 3vw; }
+    nav { padding: 1.25rem 3vw; }
     .hero-meta { grid-template-columns: 1fr; gap: 1.5rem; }
     .hero-cta { justify-content: flex-start; }
     .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
